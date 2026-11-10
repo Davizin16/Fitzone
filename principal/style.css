@@ -1,0 +1,467 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  background-color: grey;
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/*Inicio*/
+
+#inicio {
+  min-height: 100vh;
+  background-image:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.5) 50%, rgba(0, 0, 0, 1) 100%),
+    url(https://images.unsplash.com/photo-1778828494354-9b717d36dc99?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  padding: 80px 40px;
+  height: 600px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/*Cabeçalho*/
+.Cabeçalho {
+  position: fixed;
+  top: 0%;
+  right: 0%;
+  width: 100%;
+  display: flex;
+  gap: 35px;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 20px;
+  font-weight: 800;
+  font-family: "Montserrat", sans-serif;
+  background-color: rgba(0, 0, 0, 0.55);
+  font-size: 20px;
+}
+.Cabeçalho p {
+  margin: 0;
+}
+.Cabeçalho a {
+  text-decoration: none;
+  color: white;
+}
+#C:hover {
+  color: red;
+  transition: 0.3s;
+}
+#I:hover {
+  color: red;
+  transition: 0.3s;
+}
+#S:hover {
+  color: red;
+  transition: 0.3s;
+}
+
+#P:hover {
+  color: red;
+  transition: 0.3s;
+}
+
+/*Titulo*/
+
+h1 {
+  justify-content: center;
+  display: flex;
+  color: red;
+  font-size: clamp(60px, 9vw, 110px);
+  font-weight: 800;
+  font-family: "Montserrat", sans-serif;
+  -webkit-text-stroke: 2px black;
+
+  margin: 40px 0;
+}
+
+/* Botão Começar*/
+
+#div-bt-começar {
+  display: flex;
+  justify-content: center;
+}
+
+#bt-começar {
+  border: none;
+  border-radius: 15px;
+  background-color: #cc0000;
+  color: white;
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(20px, 2.5vw, 32px);
+  font-weight: 700;
+  padding: 14px 35px;
+  letter-spacing: 1px;
+  box-shadow: 0rem 8px 20px rgb(0, 0, 0, 0.8);
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+#bt-começar:hover {
+  background-color: #cc0000;
+  transform: translateY(-10px);
+  box-shadow: 0rem 12px 24px rgba(0, 0, 0, 0.6);
+}
+#bt-começar:active {
+  transform: translateY(0);
+}
+
+/* Transforme*/
+
+#transforme {
+  min-height: 600px;
+  background-image:
+    linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.2) 25%),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.3) 50%, rgba(0, 0, 0, 0.8) 100%),
+    url(https://img.magnific.com/fotos-gratis/homem-atletico-a-praticar-ginastica-para-manter-se-em-forma_23-2150989953.jpg?semt=ais_hybrid&w=740&q=80);
+  height: 600px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  padding: 80px 40px;
+}
+
+#transf {
+  justify-content: center;
+  display: flex;
+  color: #fff;
+  font-size: clamp(35px, 5vw, 65px);
+  font-weight: 800;
+  font-family: "Montserrat" sans-serif;
+  line-height: 1.2;
+  letter-spacing: 1px;
+  margin: 0 0 20px;
+  text-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.6),
+    0 0 20px rgba(255, 0, 0, 0.5);
+}
+
+#text1 {
+  max-width: 900px;
+  color: white;
+  font-size: clamp(18px, 2vw, 28px);
+  font-family: "Montserrat" sans-serif;
+  font-weight: 700;
+  text-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.6),
+    0 0 20px white;
+}
+span {
+  color: #cc0000;
+  text-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.6),
+    0 0 20px rgba(255, 0, 0, 0.8);
+  font-size: 50px;
+}
+/*Botão Transorme*/
+#conhecer-planos,
+#Fale-conosco {
+  border: none;
+  border-radius: 15px;
+  background-color: #cc0000;
+  color: white;
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(18px, 2vw, 26px);
+  box-shadow: 0rem 8px 20px rgb(0, 0, 0, 0.8);
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 14px 30px;
+  cursor: pointer;
+}
+
+.bts-transforme {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+  margin-top: 25px;
+}
+
+/*Sobre*/
+
+#sobretxt {
+  color: red;
+  font-size: clamp(40px, 5vw, 65px);
+  margin-bottom: 40px;
+  font-family: "Montserrat" sans-serif;
+  display: flex;
+  justify-content: center;
+  line-height: 1.3;
+  letter-spacing: 1px;
+  text-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.6),
+    0 0 20px rgba(255, 0, 0, 0.5);
+}
+
+#sobre {
+  min-height: 650px;
+  background-image:
+    linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.2) 100%),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.3) 50%, rgba(0, 0, 0, 1) 100%),
+    url(https://img.magnific.com/fotos-gratis/halteres-no-chao-de-uma-academia-ai-generative_123827-23743.jpg);
+  height: 600px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  color: white;
+  padding: 80px 40px;
+}
+
+/*Cards Sobre*/
+
+.detalhes {
+  margin-bottom: 30px;
+  font-family: "Montserrat" sans-serif;
+  align-items: stretch;
+  justify-content: center;
+  gap: 20px;
+  display: flex;
+  width: 100%;
+}
+
+.detalhes > div {
+  width: 220px;
+  height: 260px;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.16);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.8);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.detalhes img {
+  max-width: 100%;
+  height: 140px;
+
+  object-fit: contain;
+}
+.detalhes p {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+#li1 {
+  box-shadow: 0rem 8px 20px rgb(0, 0, 0, 1);
+  background-color: #ffffff2a;
+  border-radius: 25px;
+}
+
+#li2 {
+  box-shadow: 0rem 8px 20px rgb(0, 0, 0, 1);
+  background-color: #ffffff2a;
+  border-radius: 25px;
+}
+
+#li3 {
+  box-shadow: 0rem 8px 20px rgb(0, 0, 0, 1);
+  background-color: #ffffff2a;
+  border-radius: 25px;
+}
+#li4 {
+  box-shadow: 0rem 8px 20px rgb(0, 0, 0, 1);
+  background-color: #ffffff2a;
+  border-radius: 25px;
+}
+
+#li5 {
+  border-radius: 25px;
+  box-shadow: 0rem 8px 20px rgb(0, 0, 0, 1);
+  background-color: #ffffff2a;
+}
+
+#sobre-detalhe-txt {
+  color: white;
+  font-size: clamp(20px, 3vw, 32px);
+  font-family: "Montserrat" sans-serif;
+  font-weight: 800;
+  line-height: 1.4;
+  text-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.6),
+    0 0 20px white;
+}
+
+/*Planos*/
+
+#secao-planos {
+  min-height: 700px;
+
+  background-image:
+    linear-gradient(to bottom, #000 15%, rgba(0, 0, 0, 0.2) 100%),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.3) 50%, rgba(0, 0, 0, 1) 100%),
+    url(https://png.pngtree.com/background/20250122/original/pngtree-modern-gym-design-with-weights-and-striking-red-lighting-creating-an-picture-image_16087512.jpg);
+  height: 600px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  color: white;
+  padding: 80px 40px;
+  font-family: "Montserrat" sans-serif;
+}
+
+#planos {
+  font-size: clamp(40px, 5vw, 65px);
+  margin-bottom: 40px;
+  font-family: "Montserrat" sans-serif;
+  display: flex;
+  justify-content: center;
+  line-height: 1.3;
+  letter-spacing: 1px;
+  text-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.6),
+    0 0 20px rgba(255, 0, 0, 0.5);
+}
+#planos {
+  text-decoration: none;
+  color: red;
+}
+.preçario {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  gap: 40px;
+  font-size: 40px;
+}
+
+#basico,
+#pro,
+#premium {
+  width: 280px;
+  height: 400px;
+  padding: 30px 25px;
+  border-radius: 20px;
+  background-color: rgba(255, 4, 4, 0.15);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#basico h2,
+#pro h2,
+#premium h2 {
+  font-size: 30px;
+  margin: 0 0 20px;
+}
+
+#basico b,
+#pro b,
+#premium b {
+  font-size: 24px;
+}
+
+#basico p,
+#pro p,
+#premium p {
+  font-size: 18px;
+  margin: 18px 0;
+}
+
+.Escolher-plano {
+  margin-top: auto;
+  color: black;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  background-color: #ffffff49;
+  box-shadow: 0rem 8px 20px rgba(0, 0, 0, 1);
+  align-items: center;
+  justify-content: center;
+  padding: 10px 10px;
+  cursor: pointer;
+  font-weight: 700;
+  padding: 10px 20px;
+}
+/*Contato*/
+#contato {
+  min-height: 600px;
+  background-color: #000;
+  padding: 70px 40px;
+  color: #fff;
+  font-family: "Montserrat" sans-serif;
+}
+#contatotxt {
+  font-size: clamp(35px, 5vw, 55px);
+}
+#nomelbl,
+#emaillbl,
+#phonelbl,
+#mensagemlbl {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+#name,
+#email,
+#phone,
+#mensagem {
+  border-radius: 8px;
+  font-size: 18px;
+  padding: 10px;
+  width: min(500px, 100%);
+}
+
+#mensagem {
+  min-height: 100px;
+}
+
+#enviarbt {
+  font-size: 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #cc0000;
+  color: white;
+  padding: 10px 25px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Menu Mobile*/
+
+.menu-mobile {
+  display: none;
+}
+@media (max-width: 700px) {
+  html {
+    font-size: 50%;
+  }
+  .Cabeçalho {
+    display: none;
+  }
+
+  .menu-mobile {
+    display: block;
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    z-index: 2000;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+  }
+}

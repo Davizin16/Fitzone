@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Criar Conta</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>Criar a sua conta</h1>
+
+    <main class="Criar">
+      <form id="form-criarConta" novalidate>
+        <div class="campo">
+          <label for="nome">Qual o seu nome completo?</label>
+          <input type="text" placeholder="Seu nome" id="nome" />
+          <span class="MSG-Erro"></span>
+        </div>
+
+        <div class="campo">
+          <label for="idade">Quando nasceu?</label>
+          <input type="date" id="idade" />
+          <span class="MSG-Erro"></span>
+        </div>
+
+        <div class="campo">
+          <label for="email">Qual é o seu email?</label>
+          <input type="email" placeholder="Seu email" id="email" />
+          <span class="MSG-Erro"></span>
+        </div>
+
+        <div class="campo">
+          <label for="senha">Crie uma senha:</label>
+
+          <div class="campo-senha">
+            <input type="password" placeholder="Sua senha" id="senha" />
+            <button type="button" id="ver-senha" aria-label="Mostrar senha">
+              👁
+            </button>
+          </div>
+
+          <span class="MSG-Erro"></span>
+        </div>
+
+        <div class="campo">
+          <label for="confSenha">Confirme a sua senha:</label>
+          <input type="password" placeholder="Confirmar senha" id="confSenha" />
+          <span class="MSG-Erro"></span>
+        </div>
+
+        <button type="submit" class="botao-cadastrar">Cadastrar</button>
+      </form>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

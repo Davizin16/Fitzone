@@ -1,0 +1,91 @@
+html {
+  background-color: #b0b0b0;
+}
+
+* {
+  font-family: "Montserrat", sans-serif;
+  box-sizing: border-box;
+}
+
+h1 {
+  text-align: center;
+  font-size: 4rem;
+  color: red;
+  text-shadow:
+    0 2px 4px rgba(15, 15, 15, 0.6),
+    0 0 20px rgba(255, 0, 0, 0.5);
+}
+
+.Criar {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+#form-criarConta {
+  width: 100%;
+  max-width: 850px;
+  padding: 25px;
+  border: 2px solid black;
+  border-radius: 15px;
+  background-color: aliceblue;
+}
+
+.campo {
+  margin-bottom: 22px;
+}
+
+.campo label {
+  font-size: 18px;
+}
+
+.campo input {
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  border: 2px solid black;
+  border-radius: 10px;
+  font-size: 18px;
+  background-color: azure;
+}
+
+.campo-senha {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.campo-senha input {
+  flex: 1;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  background-color: red;
+  color: white;
+  cursor: pointer;
+}
+
+.campo-senha button {
+  flex-shrink: 0;
+  padding: 9px 12px;
+  font-size: 20px;
+}
+
+.botao-cadastrar {
+  width: 100%;
+  padding: 12px;
+  font-size: 22px;
+}
+
+.MSG-Erro {
+  display: none;
+  margin-top: 6px;
+  color: red;
+  font-size: 14px;
+}
+
+.campo input.input-erro {
+  border: 2px solid red;
+}

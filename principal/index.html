@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fitzone</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    
+    <header>
+      <section id="inicio">
+        <div class="menu-mobile">☰         
+        </div>
+        <div class="Cabeçalho">
+          <a href="#inicio">
+            <p id="I">Início</p>
+          </a>
+         <a href="#sobre">
+           <p id="S">Sobre Nós</p>
+         </a>
+          <a href="#secao-planos" target="_self">
+            <p id="P">Planos</p>
+          </a>
+          <a href="#contato">
+            <p id="C">Contacto</p>
+          </a>
+          
+        </div>
+
+        <h1>FitZone</h1>
+        <div id="div-bt-começar">
+         <a href="#secao-planos"> <button id="bt-começar">Começar Agora!</button></a>
+        </div>
+      </section>
+  
+    </header>
+
+    <main>
+      
+      <div id="transforme">
+        <div>
+          <h2 id="transf">TRANSFORME O SEU CORPO<br>TRANSFORME A SUA VIDA</h2>
+          <p id="text1">
+            Treinos personalizados, equipamentos modernos e acompanhamento
+            profissional para você alcançar seus <br> <span>OBJETIVOS</span>
+          </p>
+        </div>
+        <div class="bts-transforme">
+        <div><a href="#secao-planos"><button id="conhecer-planos">Conhecer Planos</button></a></div>
+        <div><a href="#contato"><button id="Fale-conosco">Fale Conosco</button></a></div></section></div>
+      </div>
+
+      <section id="sobre">
+        <div>
+          <h2 id="sobretxt">SOBRE A ACADEMIA</h2>
+          <div class="detalhes">
+              <div id="li1">
+                <p>Equipamentos Modernos</p>
+                 <img src="pngegg.png" alt="Dumbbell"
+                width="400px">
+              </div>
+              <div id="li2">
+                <p>Personal Trainers</p> <img src="ChatGPT Image 1_09_2026, 15_30_03.png" alt="Personal" width="150px">
+              </div>
+              <div id="li3">
+                <p>Área de Musculação</p> <img src="pngwing.com (2).png" alt="Musculação"
+                width="230px">
+              </div>
+              <div id="li4">
+                <p>Área de  Cardio</p> <img src="https://static.thenounproject.com/png/2998514-200.png" alt="cardio"
+                width="200px">
+              </div>
+              <div id="li5">
+                <p>Aulas em Grupo</p> <img src="exercise-icon-16337.png" alt="Grupo"
+                width="300px">
+              </div>
+          </div>
+        
+          <p id="sobre-detalhe-txt">
+            Possuimos +20 profissionais para auxiliar no seu treino perfeito e +10
+            anos de experiência
+          </p>
+        </div>
+      </section>
+
+      <section id="secao-planos">
+        <div >
+          <h2 id="planos">PLANOS</h2>
+        
+            <div class="preçario">
+              <div id="basico">
+                <h2>Basico</h2>
+                <b>19,99€/mês</b>
+                <p>Acesso à musculação</p>
+                <p>Acessoa ao cardio</p>
+                <p>Balneário com chuveiro</p>
+                <div>
+                  <button class="Escolher-plano">Escolher Plano</button>
+                </div>
+              </div>
+        
+              <div id="pro">
+                <h2>Pro</h2>
+                <b>29,99€/mês</b>
+                <p>Tudo do Basic</p>
+                <p>Aulas em grupo</p>
+                <p>Avaliação física</p>
+                <div>
+                  <button class="Escolher-plano"><b>Escolher Plano</b></button>
+                </div>
+              </div>
+              <div id="premium">
+                <h2>Premium</h2>
+                <b>49,99€/mês</b>
+                <p>Tudo do Pro</p>
+                <p>Personal Trainer</p>
+                <p>Plano Alimentar</p>
+                <div>
+                <button class="Escolher-plano">Escolher Plano</button>
+              </div>
+              </div>
+            </div>
+        
+        
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <section id="contato">
+        <div>
+          <form action=""></form>
+          <h2 id="contatotxt">Entre em contato conosco</h2>
+          <div id="nomelbl">
+            <label for="name">Nome</label>
+            <br>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              placeholder="Seu Nome"
+              pattern="[a-zA-Z"]
+              required
+              title="Apenas Letras"
+            />
+          </div>
+          <div id="emaillbl">
+            <label for="email">E-mail</label>
+            <br>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="Seu email"
+              required
+            />
+          </div>
+          <div id="phonelbl">
+            <label for="phone">Phone</label>
+            <br>
+            <input
+              type="number"
+              name="phone"
+              id="phone"
+              placeholder="Seu numero de Telefone"
+              required
+            />
+            <div id="mensagemlbl">
+              <label for="mensagem">Mensagem</label>
+              <br>
+              <input
+               type="text"
+               name="Mensagem"
+               id="mensagem"
+               placeholder="Deixe sua mensagem"
+               required
+              >
+            </div>
+          </div><br>
+          <button id="enviarbt" type="submit">Enviar</button>
+        </div>
+      </section>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
