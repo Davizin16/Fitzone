@@ -1,49 +1,72 @@
-# FitZone
 
-**Gym Website & Membership Platform**
 
-FitZone is a web development project focused on creating a modern and responsive website for a gym.
+# 🏋️ FitZone
 
-## Overview
+### Responsive Gym Website
 
-The project aims to provide visitors with information about the gym, its membership plans and account access.
+FitZone is a modern gym website developed to showcase membership plans and provide information about a fitness center.
 
-## Technologies
+The project focuses on front-end development, responsive layouts and user interface design.
 
-- HTML
-- CSS
-- JavaScript
+## 📸 Project Preview
 
-## Features
+## Homepage
+![FitZone Preview](assets/screenshots/FITZONE-Inicial.png)
+
+## Motivation
+![FitZone Preview](assets/screenshots/FITZONE-Motivacional.png)
+
+## Plans
+![FitZone Preview](assets/screenshots/FITZONE-Planos.png)
+
+## Login
+![FitZone Preview](assets/screenshots/FITZONE-Login.png)
+
+## Create Account 
+![FitZone Preview](assets/screenshots/FITZONE-Criar-Conta.png)
+
+## ✨ Features
 
 - Responsive website design
 - Gym presentation page
 - Membership plans
-- User login interface
-- Account registration interface
+- Login interface
+- User registration interface
+- Multi-page navigation
 
-## Project Structure
+## 🛠️ Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+
+## 📂 Project Structure
 
 ```text
 FitZone/
 ├── index.html
 ├── login/
 ├── cadastro/
-└── assets/
+├── assets/
+└── README.md
 ```
 
-## Development
+## 🎯 Development Highlights
 
-FitZone was developed as a practical project to apply and strengthen my knowledge of web development.
+Throughout this project, I focused on:
 
-The main goal was to put theoretical concepts into practice, improve my skills in HTML, CSS and JavaScript, and gain hands-on experience building a website from scratch.
+- Structuring web pages with HTML
+- Creating layouts and styling with CSS
+- Applying JavaScript fundamentals
+- Building responsive interfaces
+- Organizing a multi-page website
 
-This project represents part of my learning journey as an aspiring web developer.
+## 📌 Project Status
 
-## Author
+This project is currently not under active development. It represents a practical front-end project created to apply web development concepts and demonstrate my experience building websites.
+
+## 👨‍💻 Author
 
 **Davi Moreira**
 
-Aspiring Web Developer
-
-[GitHub Profile](https://github.com/Davizin16)
+[GitHub](https://github.com/Davizin16) · [LinkedIn](https://www.linkedin.com/in/davi-moreira-a3b596450/)
