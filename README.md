@@ -10,20 +10,20 @@ The project focuses on front-end development, responsive layouts and user interf
 
 ## 📸 Project Preview
 
-## Homepage
-![FitZone Preview](assets/screenshots/FITZONE-Inicial.png)
+### Homepage
+![FitZone Homepage](assets/screenshots/FITZONE-Inicial.png)
 
-## Motivation
-![FitZone Preview](assets/screenshots/FITZONE-Motivacional.png)
+### Motivation
+![FitZone Motivation](assets/screenshots/FITZONE-Motivacional.png)
 
-## Plans
-![FitZone Preview](assets/screenshots/FITZONE-Planos.png)
+### Plans
+![FitZone Plans](assets/screenshots/FITZONE-Planos.png)
 
-## Login
-![FitZone Preview](assets/screenshots/FITZONE-Login.png)
+### Login
+![FitZone Login](assets/screenshots/FITZONE-Login.png)
 
-## Create Account 
-![FitZone Preview](assets/screenshots/FITZONE-Criar-Conta.png)
+### Create Account
+![FitZone Create Account](assets/screenshots/FITZONE-Criar-Conta.png)
 
 ## ✨ Features
 
